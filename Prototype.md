@@ -6,8 +6,9 @@ Amazon Product Advertising APIs provides many operations. For our project we wil
 ## Item Search:
 The user will be able to search for items by entering a string. The backend will return to the user an Id and title of the item that was found in the Amazon APIs. 
 After that, the user will be able to click on any row from the items list to get all the details for the item that they clicked on. The backend will return to the following:
-1. Id.
-2. Title.
-3. Manufacturer.
-4. ProductGroup.
-5. Link to the Amazon page.
+* Id.
+* Picture.
+* Title.
+* Manufacturer.
+* ProductGroup.
+* Link to the Amazon page.
