@@ -19,6 +19,7 @@ https://webdev-neu-backend.herokuapp.com/swagger-ui.html
 ## Example
 1: curl -X GET "https://webdev-neu-backend.herokuapp.com/api/amazon/product/?searchText=Harry" -H "accept: */*"
 
+
 Result :
 [
   {
@@ -29,6 +30,8 @@ Result :
 ]
 
 2: curl -X GET "https://webdev-neu-backend.herokuapp.com/api/amazon/product/tt1201607" -H "accept: */*"
+
+
 Result:
 {
   "id": "tt1201607",
