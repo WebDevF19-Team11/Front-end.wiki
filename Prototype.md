@@ -15,6 +15,7 @@ After that, the user will be able to click on any row from the items list to get
 
 ## URL
 https://webdev-neu-backend.herokuapp.com/swagger-ui.html
+
 https://wbdv-team11-prototype-frontend.herokuapp.com/
 ## Example
 1: curl -X GET "https://webdev-neu-backend.herokuapp.com/api/amazon/product/?searchText=Harry" -H "accept: */*"
